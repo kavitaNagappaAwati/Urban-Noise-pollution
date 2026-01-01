@@ -1,0 +1,4 @@
+Bangalore,75.5 
+Bangalore,80.2 
+Mysore,68.3 
+Mysore,72.1 
